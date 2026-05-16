@@ -1,0 +1,15 @@
+.container {
+  height: 30px;
+  width: 400px;
+  background-color: grey;
+  border-radius: 1rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: green;
+}
