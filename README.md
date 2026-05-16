@@ -1,16 +1,33 @@
-# React + Vite
+# Progress Bar React Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple animated progress bar built with React using `useState` and `useEffect`. The progress bar fills automatically from 0% to 100% when toggled.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- Animated progress bar
+- React Hooks (`useState`, `useEffect`)
+- Smooth interval-based filling
+- Toggle button to mount/unmount the component
+- Clean and minimal UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+src/
+│
+├── Components/
+│   ├── ProgressBar.jsx
+│   └── ProgressBar.css
+│
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+
+<img width="793" height="492" alt="Screenshot 2026-05-16 at 4 32 08 PM" src="https://github.com/user-attachments/assets/205099f3-f084-4b23-9fea-b5adac8fbaef" />
